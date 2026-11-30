@@ -6,6 +6,10 @@ import ExampleCards from "../../components/ExampleCards.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import {
+  examplePageDescription,
+  examplePageTitle,
+} from "../../data/example-seo";
+import {
   diagramUrl,
   EXAMPLE_PROVIDER_LABELS,
   type PublishedExample,
@@ -37,22 +41,8 @@ const crumbs = [
   { name: "Examples", path: "/examples/" },
   { name: example.title, path: example.path },
 ];
-const shortName = {
-  aws: "AWS",
-  gcp: "GCP",
-  k8s: "Kubernetes",
-  cloudflare: "Cloudflare",
-}[example.provider];
-const named = /\b(AWS|GCP|Google Cloud|Kubernetes|Cloudflare)\b/.test(
-  example.title,
-)
-  ? example.title
-  : `${shortName} ${example.title}`;
-const heading = /Architecture$/.test(named)
-  ? `${named} Diagram`
-  : `${named} Architecture Diagram`;
-const title = heading.length > 55 ? heading : `${heading} | ArchLex`;
-const description = `${example.description}. ${providerName} diagram as code: copy the ArchLex source or edit it in the playground.`;
+const title = examplePageTitle(example);
+const description = examplePageDescription(example);
 const imageObject = {
   "@context": "https://schema.org",
   "@type": "ImageObject",
