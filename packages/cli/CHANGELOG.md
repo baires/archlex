@@ -1,5 +1,11 @@
 # @archlex/cli
 
+## 0.5.2
+
+### Patch Changes
+
+- 281a0c7: Bump dependencies (Dependabot).
+
 ## 0.5.1
 
 ### Patch Changes
