@@ -43,7 +43,7 @@
     "@archlex/k8s": "workspace:*",
     "@biomejs/biome": "^2.6.9",
     "@changesets/cli": "^3.0.3",
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.66.0",
     "@types/node": "^26.6.11",
     "@xmldom/xmldom": "0.9.12",
     "fast-check": "^4.11.0",
